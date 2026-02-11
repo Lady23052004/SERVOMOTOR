@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-node-20260207220712496D45">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v3.0.2">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>Sensores y servomotores con Arduino: detección de distancia y control de movimiento. | DOCENTE EXPERTO</title>
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"> </script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css">
+<script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+</head>
+<body class="exe-export exe-web-site" lang="es">
+<script>document.body.className+=" js"</script><div class="exe-content exe-export pre-js siteNav-hidden"> <nav id="siteNav"> <ul> <li> <a href="../index.html" class="main-node no-ch">PORTADA</a>
+</li>
+<li class="active"> <a href="../html/sensores-y-servomotores-con-arduino-deteccion-de-distancia-y-control-de-movimiento.html" class="active daddy">Sensores y servomotores con Arduino: detección de distancia y control de movimiento.</a><ul> <li> <a href="../html/actividad-1.html" class="no-ch">Actividad 1</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/servomotor.html" class="daddy">Servomotor</a><ul class="other-section"> <li> <a href="../html/actividad-11.html" class="no-ch">Actividad 1</a>
+</li>
+<li> <a href="../html/evaluacion.html" class="no-ch">Evaluación</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/informe-del-progreso.html" class="no-ch">INFORME DEL PROGRESO</a>
+</li>
+<li> <a href="../html/descarga-el-archivo-fuente.html" class="no-ch">DESCARGA EL ARCHIVO FUENTE</a>
+</li>
+</ul></nav><main id="20260207220712496D45" class="page"> <header id="header-20260207220712496D45" class="main-header"> <div class="package-header"><h1 class="package-title">DOCENTE EXPERTO</h1></div>
+<div class="page-header"><h2 class="page-title">Sensores y servomotores con Arduino: detección de distancia y control de movimiento.</h2></div></header><div id="page-content-20260207220712496D45" class="page-content"> <article id="20260207220820116E9Z" class="box"> <header class="box-head"> <div class="box-icon exe-icon"> <img src="../theme/icons/activity.png" alt="">
+</div>
+<h1 class="box-title">Objetivo y resultado de aprendizaje</h1>
+<button class="box-toggle box-toggle-on" title="Ocultar/Mostrar contenido"> <span>Ocultar/Mostrar contenido</span></button></header><div class="box-content"> <div id="20260207220820112GWZ" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><img src="../content/resources/20260207220820112GWZ/rompecabezas.png" width="30" height="30" alt=""> <strong>Objetivo: </strong>Programar el sensor ultrasónico y el servomotor con Arduino para medir distancias y controlar dispositivos de forma automática.</p>
+<p><strong>Resultado de aprendizaje: </strong>El estudiante programa el sensor ultrasónico y el servomotor con Arduino para medir distancias y controlar dispositivos de forma automática.</p><p class="clearfix"></p></div>
+            </div></div></div></div>
+</div></article><article id="2026020722094207711Y" class="box"> <header class="box-head"> <div class="box-icon exe-icon"> <img src="../theme/icons/arts.png" alt="">
+</div>
+<h1 class="box-title">Recursos necesarios</h1>
+<button class="box-toggle box-toggle-on" title="Ocultar/Mostrar contenido"> <span>Ocultar/Mostrar contenido</span></button></header><div class="box-content"> <div id="20260207220942073WWM" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>Hardware </strong></p>
+<p>● Placa Arduino Uno</p>
+<p>● Sensor ultrasónico HC-SR04</p>
+<p>● Servomotor (SG90 o similar)</p>
+<p>● LED</p>
+<p>● Zumbador (buzzer)</p>
+<p>● Resistencias (220 Ω o 330 Ω)</p>
+<p>● Protoboard</p>
+<p>● Cables jumper (macho–macho)</p>
+<p>● Cable USB para Arduino</p>
+<p>● Fuente de alimentación (5V desde Arduino)</p>
+<p><strong>Software </strong></p>
+<p>● Plataforma tinkercad</p>
+<p>● Computador &nbsp;</p><p class="clearfix"></p></div>
+            </div></div></div></div>
+</div></article><article id="20260207221116191HGW" class="box"> <header class="box-head no-icon"> <h1 class="box-title">Preguntas de activación de conocimientos previos.</h1>
+<button class="box-toggle box-toggle-on" title="Ocultar/Mostrar contenido"> <span>Ocultar/Mostrar contenido</span></button></header><div class="box-content"> <div id="20260207221116187QDO" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><img src="../content/resources/20260207221116187QDO/3_49.png" width="200" height="234" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p style="text-align: center;">1. ¿Qué es un sensor y para qué sirve en un proyecto electrónico?</p>
+<p style="text-align: center;">2. ¿Cómo puede un dispositivo saber si un objeto está cerca o lejos?&nbsp;</p><p class="clearfix"></p></div>
+            </div></div></div></div>
+</div></article><article id="20260207221219236629" class="box"> <header class="box-head no-icon"> <h1 class="box-title">Tema 1:Sensor ultrasónico HC-SR04 El sensor ultrasónico HC-SR04 pe</h1>
+<button class="box-toggle box-toggle-on" title="Ocultar/Mostrar contenido"> <span>Ocultar/Mostrar contenido</span></button></header><div class="box-content"> <div id="20260207221219232W47" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>El sensor ultrasónico HC-SR04 permite medir distancias mediante ondas ultrasónicas. Emite un sonido inaudible que rebota en los objetos y vuelve al sensor, calculando el tiempo de retorno para determinar la distancia.&nbsp;</p>
+<p><img src="../content/resources/20260207221219232W47/Captura_de_pantalla_2026-02-07_221403.png" width="372" height="210" alt="" style="display: block; margin-left: auto; margin-right: auto;"><br></p>
+<p>➢ Trig: Terminal que envía el pulso ultrasónico. [PIN]</p>
+<p>➢ Echo: Terminal que recibe el pulso reflejado. &nbsp;[PIN]</p>
+<p>➢ VCC: Conexión positiva. [5V]</p>
+<p>➢ GND: Conexión a tierra. &nbsp;[GND]&nbsp;</p>
+<p style="text-align: center;"><br></p><p class="clearfix"></p></div>
+            </div></div></div></div>
+</div></article><article id="20260207221903062T42" class="box"> <header class="box-head no-icon"> <h1 class="box-title">Conexión en Arduino</h1>
+<button class="box-toggle box-toggle-on" title="Ocultar/Mostrar contenido"> <span>Ocultar/Mostrar contenido</span></button></header><div class="box-content"> <div id="202602072219030593OT" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Para utilizar el sensor se conecta el pin Trig a un pin digital de Arduino, el pin Echo a otro pin digital, VCC a 5V y TIERRA a GND, la corriente fluye correctamente y el sensor puede enviar y recibir los pulsos ultrasónicos para medir la distancia.&nbsp;</p>
+<p>En la imagen se puede ver cómo están conectados Trig, Echo, VCC y GND al Arduino, mostrando la disposición correcta del circuito.&nbsp;</p>
+<p><img src="../content/resources/202602072219030593OT/mceclip1.png"></p>
+<p>Ejemplo de ultrasonido + módulo serial</p>
+<p><strong>Simulación Tinkercad:</strong><a href="https://www.tinkercad.com/things/15HupkbaTrF-ultrasonido-modulo-serial" id="link_0"><strong> </strong>Ultrasonido + Módulo serial&nbsp;</a></p><p class="clearfix"></p></div>
+            </div></div></div></div>
+</div></article>
+</div></main><div class="nav-buttons"> <a href="../index.html" title="Anterior" class="nav-button nav-button-left"> <span>Anterior</span></a><a href="../html/actividad-1.html" title="Siguiente" class="nav-button nav-button-right"> <span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">creative commons: attribution - share alike 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(nueva ventana)</span></span></a></p>
+</body>
+</html>
